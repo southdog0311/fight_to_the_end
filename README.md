@@ -1,3 +1,20 @@
+# fight_to_the_end
+
+以 C# Windows Forms 製作的雙人對戰遊戲，結合移動、射擊、道具與限時奪寶。
+
+## 專案導覽與使用方式
+
+以 Windows 上的 Visual Studio 開啟 `Fight_till_the_End-main/Fight_til_the_End.sln`，安裝 .NET Framework 4.7.2 開發工具後建置執行。
+
+| 玩家 | 移動 | 射擊 |
+| --- | --- | --- |
+| 蜘蛛人 | W、A、S、D | 空白鍵 |
+| 綠惡魔 | 方向鍵 | Enter |
+
+Esc 可離開遊戲。原有文件保留遊戲規則、道具、畫面及開發成員，詳細玩法見下方。
+
+## 既有專案說明
+
 [![hackmd-github-sync-badge](https://hackmd.io/AvjW12S1ROaGXk7c91VoVA/badge)](https://hackmd.io/AvjW12S1ROaGXk7c91VoVA)
 
 # C#視窗專題 - Fight_till_the_End
@@ -43,3 +60,8 @@
 
 ###### tags: C#
 
+## 文件依據
+
+本文件依公開主分支的目錄、既有文件與可讀取原始碼整理。上述指令與操作流程尚待實際環境驗證。
+
+[GitHub 專案](https://github.com/southdog0311/fight_to_the_end)
